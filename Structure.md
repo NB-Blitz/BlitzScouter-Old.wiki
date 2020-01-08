@@ -31,4 +31,5 @@ MVC stands for Model, View, and Controller. **Models** are classes that store da
     * Index.cshtml - The match lookup form.
     * Scout.cshtml - The match overview page.
 * config.txt - Configuration files. (See "Configuration" for more info)
+
 Any other unlisted file is most likely put there by Visual Studio and is untouched by New Berlin Blitz.
