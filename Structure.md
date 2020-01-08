@@ -7,12 +7,14 @@ MVC stands for Model, View, and Controller. **Models** are classes that store da
 * Controllers
   * MainController.cs - Manages all of the views the scouters view
   * TeamController.cs - Manages all of the views used for team lookup
+  * RoundController.cs - Manages all of the views used for match lookup
 * Models
-  * BSAverage.cs - Stores average team data.
+  * BSMatch.cs - Stores each team on the blue or red alliance.
   * BSContext.cs - Used for passing database data to the controller, service, and repository.
   * BSMatch.cs - Stores the averages for each team for an upcoming match.
   * BSRaw.cs - Stores the raw data entered in by a scouter.
-  * BSTeam.cs - Stores basic team data for later viewing
+  * BSTeam.cs - Stores basic team data for later viewing.
+  * BSConfig.cs - Stores configuration data. (See "Configuration" for more info)
 * Repository
   * BSRepo.cs - The main repository class.
 * Services
@@ -25,4 +27,8 @@ MVC stands for Model, View, and Controller. **Models** are classes that store da
   * Team
     * Index.cshtml - The team lookup form.
     * Scout.cshtml - The team information form.
+  * Round
+    * Index.cshtml - The match lookup form.
+    * Scout.cshtml - The match overview page.
+* config.txt - Configuration files. (See "Configuration" for more info)
 Any other unlisted file is most likely put there by Visual Studio and is untouched by New Berlin Blitz.
