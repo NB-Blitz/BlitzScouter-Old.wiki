@@ -49,3 +49,10 @@ Sets the competition used for The Blue Alliance integration. To acquire your com
 #### Example
 `tba-comp,2019wimi`
 Sets your competition to the 2019 Wisconsin Regional.
+### Description
+A short span of text used for description of clarification.
+#### Syntax
+`desc,{description}`
+#### Example
+`desc,Would you like some cookies?`
+Created a description span that says "Would you like some cookies?"
