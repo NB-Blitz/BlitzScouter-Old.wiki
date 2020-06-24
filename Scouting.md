@@ -1,5 +1,0 @@
-# FRC Scouting
-## What is scouting?
-Scouting is the task of gathering data about your opponents and using it in order to strategize against them during the match. This is often done by watching the team's robot compete in matches and recording it's performance. There are many methods teams can use to gather the data, but New Berlin Blitz mainly uses a web app that runs on a set of six scouters' phones. These scouters then watch six robots compete every match and enter in the data which gets uploaded for later use.
-## Alliance Selection
-In addition to strategy, the data gathered is also used for a process called Alliance Selection. Before lunch on the Saturday of competition, alliance selection takes place. During alliance selection, the top 8 teams each get to pick 2 teams to join their alliance. Each alliance then competes in during the finals. Being able to properly choose what teams should join your alliance is key.
